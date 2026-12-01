@@ -5,9 +5,18 @@
     <meta http-equiv="X-UA-Compatible" content="IE=edge">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Shravan Chaudhari</title>
-    <meta name="description" content="Shravan Chaudhari — CS PhD student at Johns Hopkins University working on trustworthy AI, LLM agents for code, and domain adaptation.">
+    <meta name="description" content="Shravan Chaudhari — CS PhD student at Johns Hopkins University working on embodied agents and 3D object memory, LLM agents for code, continual learning, and machine learning under distribution shift.">
     <meta name="author" content="Shravan Chaudhari">
     <link rel="shortcut icon" href="favicon.ico">
+    <link rel="canonical" href="https://shra1-25.github.io/">
+
+    <!-- Link previews (Slack, X, LinkedIn) -->
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Shravan Chaudhari — PhD student, Johns Hopkins University">
+    <meta property="og:description" content="Embodied agents and 3D object memory, LLM agents for code, continual learning, and ML under distribution shift.">
+    <meta property="og:url" content="https://shra1-25.github.io/">
+    <meta property="og:image" content="https://shra1-25.github.io/assets/images/profile.png">
+    <meta name="twitter:card" content="summary">
 
     <!-- Google tag (gtag.js) -->
     <script async src="https://www.googletagmanager.com/gtag/js?id=G-4QF7BF6CV5"></script>
@@ -29,28 +38,45 @@
         })();
     </script>
 
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Lora:ital,wght@0,400;0,500;0,600;1,400&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.5.2/css/all.min.css">
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/jpswalsh/academicons@1/css/academicons.min.css">
     <link rel="stylesheet" href="assets/css/styles.css">
 </head>
 
-<body>
+<body id="top">
 
-<button id="theme-toggle" class="theme-toggle" aria-label="Toggle dark mode">
-    <i class="fas fa-moon"></i>
-</button>
+<a class="skip-link" href="#publications">Skip to publications</a>
+
+<!-- ======== NAV ======== -->
+<header class="topbar">
+    <nav class="nav" aria-label="Sections">
+        <a class="brand" href="#top">Shravan Chaudhari</a>
+        <ul class="nav-links">
+            <li><a href="#news">News</a></li>
+            <li><a href="#research">Research</a></li>
+            <li><a href="#publications">Publications</a></li>
+            <li><a href="#experience">Experience</a></li>
+            <li><a href="assets/CV/CV.pdf" target="_blank" rel="noopener">CV</a></li>
+        </ul>
+        <button id="theme-toggle" class="theme-toggle" aria-label="Toggle dark mode">
+            <i class="fas fa-moon"></i>
+        </button>
+    </nav>
+</header>
 
 <main class="container">
 
     <!-- ======== HERO ======== -->
     <section class="hero">
         <div class="hero-photo">
-            <img src="assets/images/profile.png" alt="Shravan Chaudhari" />
+            <img src="assets/images/profile.png" alt="Shravan Chaudhari" width="440" height="440" />
         </div>
         <div class="hero-text">
             <h1>Shravan Chaudhari</h1>
-            <p class="affil">PhD Student, Computer Science<br>
+            <p class="affil">PhD Student, Computer Science &middot;
                 <a href="https://www.cs.jhu.edu/" target="_blank" rel="noopener">Johns Hopkins University</a></p>
 
             <p class="bio">
@@ -79,7 +105,7 @@
     </section>
 
     <!-- ======== NEWS ======== -->
-    <section class="block">
+    <section class="block" id="news">
         <h2>News</h2>
         <ul class="news">
             <li><span class="when">Oct 2026</span><span class="what">New preprint on arXiv: <em>Never Look Back: Understanding Persistence in 3D Object Memory from Egocentric Videos</em>, with W. Paul, H. Bharadhwaj, and Profs. Saria and Chellappa. <a href="https://arxiv.org/abs/2610.10538" target="_blank" rel="noopener">[arXiv]</a></span></li>
@@ -88,21 +114,61 @@
             <li><span class="when">Sep 2026</span><span class="what">Paper accepted to the <a href="https://neurips.cc/Conferences/2026" target="_blank" rel="noopener">NeurIPS 2026</a> main track: <em>FLAME: Adaptive Mixture-of-Experts for Continual Multimodal Multi-Task Learning</em>, co-led with X. Han, with T. Ranade and Profs. Chellappa and Saria. <a href="https://arxiv.org/abs/2605.09355" target="_blank" rel="noopener">[arXiv]</a></span></li>
             <li><span class="when">Sep 2026</span><span class="what">Paper accepted to the <a href="https://2026.emnlp.org/" target="_blank" rel="noopener">EMNLP 2026</a> main conference: <em>SpIDER</em>, on spatially informed dense embedding retrieval for software issue localization, from my time at Amazon. <a href="https://arxiv.org/abs/2512.16956" target="_blank" rel="noopener">[arXiv]</a></span></li>
             <li><span class="when">Jun 2026</span><span class="what">Paper accepted to <a href="https://eccv.ecva.net/" target="_blank" rel="noopener">ECCV 2026</a>: <em>Shared LoRA Subspaces for Almost Strict Continual Learning</em>, with Prakhar Kaushik and Profs. Chellappa and Yuille. <a href="https://arxiv.org/abs/2602.06043" target="_blank" rel="noopener">[arXiv]</a></span></li>
-            <li><span class="when">May 2026</span><span class="what">New preprint <em>FLAME</em>, on adaptive mixture-of-experts for continual multimodal multi-task learning, co-led with X. Han, with Profs. Chellappa and Saria. <a href="https://arxiv.org/abs/2605.09355" target="_blank" rel="noopener">[arXiv]</a></span></li>
-            <li><span class="when">May 2026</span><span class="what">Paper accepted to <a href="https://openreview.net/forum?id=uAJDta7VaQ" target="_blank" rel="noopener">TMLR</a>: <em>Open-Set Domain Adaptation Under Background Distribution Shift</em>, with Yoav Wald and Prof. Saria.</span></li>
-            <li><span class="when">Jan 2026</span><span class="what">Started as a Student Researcher with the GitHub Copilot Science team at Microsoft.</span></li>
-            <li><span class="when">Dec 2025</span><span class="what">Three preprints out: <em>Open-Set Domain Adaptation Under Background Distribution Shift</em>, <em>The Universal Weight Subspace Hypothesis</em>, and <em>SpIDER</em> for issue localization in code graphs.</span></li>
-            <li><span class="when">Sep 2025</span><span class="what">Wrapped up an Applied Scientist II internship with the Amazon Coding Agents team.</span></li>
-            <li><span class="when">Jun 2025</span><span class="what"><em>EigenLoRAx</em> presented at the <a href="https://cvpr.thecvf.com/" target="_blank" rel="noopener">CVPR 2025</a> Workshops.</span></li>
-            <li><span class="when">Apr 2025</span><span class="what">Paper accepted to <a href="https://openreview.net/forum?id=W6GQvdOGHg" target="_blank" rel="noopener">TMLR</a>: rethinking time encoders for dynamic graph learning.</span></li>
-            <li><span class="when">May 2023</span><span class="what">Joined the JHU CS PhD program, advised by Prof. Rama Chellappa and Prof. Suchi Saria.</span></li>
         </ul>
+        <details class="more">
+            <summary><span class="more-closed">Show 8 older updates</span><span class="more-open">Hide older updates</span></summary>
+            <ul class="news">
+                <li><span class="when">May 2026</span><span class="what">New preprint <em>FLAME</em>, on adaptive mixture-of-experts for continual multimodal multi-task learning, co-led with X. Han, with Profs. Chellappa and Saria. <a href="https://arxiv.org/abs/2605.09355" target="_blank" rel="noopener">[arXiv]</a></span></li>
+                <li><span class="when">May 2026</span><span class="what">Paper accepted to <a href="https://openreview.net/forum?id=uAJDta7VaQ" target="_blank" rel="noopener">TMLR</a>: <em>Open-Set Domain Adaptation Under Background Distribution Shift</em>, with Yoav Wald and Prof. Saria.</span></li>
+                <li><span class="when">Jan 2026</span><span class="what">Started as a Student Researcher with the GitHub Copilot Science team at Microsoft.</span></li>
+                <li><span class="when">Dec 2025</span><span class="what">Three preprints out: <em>Open-Set Domain Adaptation Under Background Distribution Shift</em>, <em>The Universal Weight Subspace Hypothesis</em>, and <em>SpIDER</em> for issue localization in code graphs.</span></li>
+                <li><span class="when">Sep 2025</span><span class="what">Wrapped up an Applied Scientist II internship with the Amazon Coding Agents team.</span></li>
+                <li><span class="when">Jun 2025</span><span class="what"><em>EigenLoRAx</em> presented at the <a href="https://cvpr.thecvf.com/" target="_blank" rel="noopener">CVPR 2025</a> Workshops.</span></li>
+                <li><span class="when">Apr 2025</span><span class="what">Paper accepted to <a href="https://openreview.net/forum?id=W6GQvdOGHg" target="_blank" rel="noopener">TMLR</a>: rethinking time encoders for dynamic graph learning.</span></li>
+                <li><span class="when">May 2023</span><span class="what">Joined the JHU CS PhD program, advised by Prof. Rama Chellappa and Prof. Suchi Saria.</span></li>
+            </ul>
+        </details>
     </section>
 
-    <!-- ======== RESEARCH INTERESTS ======== -->
-    <section class="block">
-        <h2>Research interests</h2>
-        <p class="bio">
+    <!-- ======== RESEARCH THEMES ======== -->
+    <section class="block" id="research">
+        <h2>Research</h2>
+        <p class="section-lede">Four threads run through my work. Pick one to see the related papers.</p>
+        <div class="themes">
+            <button class="theme" data-filter="embodied">
+                <span class="theme-img"><img src="assets/papers/nlb/still-thumb.webp" alt="" loading="lazy" width="640" height="237"></span>
+                <span class="theme-body">
+                    <span class="theme-title">Embodied agents &amp; memory</span>
+                    <span class="theme-text">Building 3D object memory from egocentric video, so an assistant can later answer where things are and how they moved.</span>
+                    <span class="theme-count" data-count-for="embodied"></span>
+                </span>
+            </button>
+            <button class="theme" data-filter="llm">
+                <span class="theme-img"><img src="assets/papers/spider/still-thumb.webp" alt="" loading="lazy" width="640" height="297"></span>
+                <span class="theme-body">
+                    <span class="theme-title">LLMs &amp; code agents</span>
+                    <span class="theme-text">Graph-aware retrieval for coding agents, cross-lingual unlearning, and multimodal LLMs as reasoning aids.</span>
+                    <span class="theme-count" data-count-for="llm"></span>
+                </span>
+            </button>
+            <button class="theme" data-filter="continual">
+                <span class="theme-img"><img src="assets/papers/share/still-thumb.webp" alt="" loading="lazy" width="640" height="200"></span>
+                <span class="theme-body">
+                    <span class="theme-title">Continual &amp; efficient learning</span>
+                    <span class="theme-text">Shared low-rank subspaces and mixture-of-experts models that take on new tasks without forgetting old ones.</span>
+                    <span class="theme-count" data-count-for="continual"></span>
+                </span>
+            </button>
+            <button class="theme" data-filter="shift">
+                <span class="theme-img"><img src="assets/papers/osda/still-thumb.webp" alt="" loading="lazy" width="640" height="228"></span>
+                <span class="theme-body">
+                    <span class="theme-title">Learning under distribution shift</span>
+                    <span class="theme-text">Detecting new classes when the rest of the data distribution shifts too, with guarantees, on images, text and graphs.</span>
+                    <span class="theme-count" data-count-for="shift"></span>
+                </span>
+            </button>
+        </div>
+        <p class="interests"><span class="label">Broader interests</span>
             Trustworthiness and fairness in AI &middot; LLM agents and code understanding &middot;
             Multimodal and embodied agents &middot; Graph-informed retrieval-augmented generation &middot;
             Domain adaptation under distribution shift &middot; Out-of-distribution and novel-category detection.
@@ -110,230 +176,553 @@
     </section>
 
     <!-- ======== PUBLICATIONS ======== -->
-    <section class="block">
-        <h2>Publications</h2>
-        <p class="muted">* denotes equal contribution. For a full list, see my <a href="https://scholar.google.com/citations?hl=en&user=TxzHQTUAAAAJ" target="_blank" rel="noopener">Google Scholar</a>.</p>
-
-        <div class="pub">
-            <div class="pub-img"><div class="placeholder">arXiv<br>2026</div></div>
-            <div class="pub-text">
-                <div class="pub-title"><a href="https://arxiv.org/abs/2610.10538" target="_blank" rel="noopener">Never Look Back: Understanding Persistence in 3D Object Memory from Egocentric Videos</a></div>
-                <div class="pub-authors"><strong>S. Chaudhari</strong>, W. Paul, S. Saria, R. Chellappa, H. Bharadhwaj</div>
-                <div class="pub-venue">arXiv preprint, 2026</div>
-                <div class="pub-links">
-                    <a href="https://arxiv.org/abs/2610.10538" target="_blank" rel="noopener">arXiv</a>
-                    <a href="https://arxiv.org/pdf/2610.10538" target="_blank" rel="noopener">pdf</a>
-                </div>
-            </div>
+    <section class="block" id="publications">
+        <div class="pubs-head">
+            <h2>Publications</h2>
+            <p class="muted">* denotes equal contribution. Hover a figure to play its clip; click to enlarge. Also on <a href="https://scholar.google.com/citations?hl=en&user=TxzHQTUAAAAJ" target="_blank" rel="noopener">Google Scholar</a>.</p>
         </div>
 
-        <div class="pub">
-            <div class="pub-img"><div class="placeholder">arXiv<br>2026</div></div>
+        <div class="filters" role="group" aria-label="Filter publications">
+            <button class="chip" data-filter="all" aria-pressed="true">All <span class="n"></span></button>
+            <button class="chip" data-filter="first" aria-pressed="false">First / co-first author <span class="n"></span></button>
+            <button class="chip" data-filter="embodied" aria-pressed="false">Embodied <span class="n"></span></button>
+            <button class="chip" data-filter="llm" aria-pressed="false">LLMs &amp; code <span class="n"></span></button>
+            <button class="chip" data-filter="continual" aria-pressed="false">Continual &amp; efficient <span class="n"></span></button>
+            <button class="chip" data-filter="shift" aria-pressed="false">Distribution shift <span class="n"></span></button>
+            <button class="chip" data-filter="graphs" aria-pressed="false">Graphs <span class="n"></span></button>
+            <button class="chip" data-filter="health" aria-pressed="false">Health &amp; science <span class="n"></span></button>
+        </div>
+        <p class="filter-status muted" aria-live="polite"></p>
+
+        <!-- ================= 2026 ================= -->
+        <div class="year-group" data-year="2026">
+        <h3 class="year">2026</h3>
+
+        <article class="pub" id="never-look-back" data-tags="embodied first">
+            <button class="pub-media" aria-label="Enlarge figures for Never Look Back"
+                data-hover="assets/papers/nlb/clip.webp"
+                data-gallery='[{"src":"assets/papers/nlb/still.webp","cap":"Ledger keeps a persistent 3D memory of the objects the wearer has seen, including where they were moved."},{"src":"assets/papers/nlb/clip.webp","cap":"The object memory building up over a bakery recording: wearer&#39;s view (left) and top-down memory map (right)."}]'>
+                <img class="still" src="assets/papers/nlb/still-thumb.webp" alt="Egocentric frame next to a 3D point-cloud memory with labelled objects" loading="lazy" width="640" height="237">
+                <span class="venue-tag">arXiv 2026</span>
+                <span class="media-tag"><i class="fas fa-play"></i> clip</span>
+            </button>
             <div class="pub-text">
-                <div class="pub-title"><a href="https://arxiv.org/abs/2609.40286" target="_blank" rel="noopener">Linguistic Loopholes in LLM Unlearning: From a 174-Language Benchmark to Coverage-Aware Unlearning</a></div>
+                <h4 class="pub-title"><a href="https://arxiv.org/abs/2610.10538" target="_blank" rel="noopener">Never Look Back: Understanding Persistence in 3D Object Memory from Egocentric Videos</a></h4>
+                <div class="pub-authors"><strong>S. Chaudhari</strong>, W. Paul, S. Saria, R. Chellappa, H. Bharadhwaj</div>
+                <div class="pub-venue">arXiv preprint, 2026</div>
+                <p class="pub-tldr">Ledger, a persistent 3D memory of objects seen in egocentric video, keeps track of where things are and how they moved after they leave view. It raises HD-EPIC accuracy from 29.7% to 42.6%.</p>
+                <div class="pub-links">
+                    <a href="https://ledger-3d.github.io" target="_blank" rel="noopener"><i class="fas fa-globe"></i> project</a>
+                    <a href="https://arxiv.org/abs/2610.10538" target="_blank" rel="noopener">arXiv</a>
+                    <a href="https://arxiv.org/pdf/2610.10538" target="_blank" rel="noopener">pdf</a>
+                    <a href="https://github.com/LEDGER-3D/LEDGER" target="_blank" rel="noopener"><i class="fab fa-github"></i> code</a>
+                    <button class="bib-btn" aria-expanded="false">bibtex</button>
+                </div>
+<pre class="bib" hidden>@misc{chaudhari2026lookbackunderstandingpersistence,
+  title         = {Never Look Back: Understanding Persistence in 3D Object Memory from Egocentric Videos},
+  author        = {Chaudhari, Shravan and Paul, William and Saria, Suchi and Chellappa, Rama and Bharadhwaj, Homanga},
+  year          = {2026},
+  eprint        = {2610.10538},
+  archivePrefix = {arXiv},
+  primaryClass  = {cs.CV},
+  url           = {https://arxiv.org/abs/2610.10538}
+}</pre>
+            </div>
+        </article>
+
+        <article class="pub" id="linguistic-loopholes" data-tags="llm">
+            <button class="pub-media" aria-label="Enlarge figure for Linguistic Loopholes in LLM Unlearning"
+                data-gallery='[{"src":"assets/papers/unlearning/still.webp","cap":"Unlearning in a few source languages transfers unevenly to held-out languages; COVER picks sources that cover more of them than random selection."}]'>
+                <img class="still" src="assets/papers/unlearning/still-thumb.webp" alt="Graph of languages grouped by family with arrows showing how forgetting transfers between them" loading="lazy" width="640" height="539">
+                <span class="venue-tag">arXiv 2026</span>
+            </button>
+            <div class="pub-text">
+                <h4 class="pub-title"><a href="https://arxiv.org/abs/2609.40286" target="_blank" rel="noopener">Linguistic Loopholes in LLM Unlearning: From a 174-Language Benchmark to Coverage-Aware Unlearning</a></h4>
                 <div class="pub-authors">T. Skow, <strong>S. Chaudhari</strong>, R. Chellappa, A. Yadav</div>
                 <div class="pub-venue">arXiv preprint, 2026</div>
+                <p class="pub-tldr">Unlearning a fact in one language often leaves it recoverable in others. We release a 174-language benchmark and COVER, which chooses the languages to unlearn in and cuts residual access in held-out languages by 7.8–27.3% over uniform selection.</p>
                 <div class="pub-links">
                     <a href="https://arxiv.org/abs/2609.40286" target="_blank" rel="noopener">arXiv</a>
                     <a href="https://arxiv.org/pdf/2609.40286" target="_blank" rel="noopener">pdf</a>
+                    <button class="bib-btn" aria-expanded="false">bibtex</button>
                 </div>
+<pre class="bib" hidden>@misc{skow2026linguisticloopholesllmunlearning,
+  title         = {Linguistic Loopholes in LLM Unlearning: From a 174-Language Benchmark to Coverage-Aware Unlearning},
+  author        = {Skow, Tyler and Chaudhari, Shravan and Chellappa, Rama and Yadav, Abhay},
+  year          = {2026},
+  eprint        = {2609.40286},
+  archivePrefix = {arXiv},
+  primaryClass  = {cs.CL},
+  url           = {https://arxiv.org/abs/2609.40286}
+}</pre>
             </div>
-        </div>
+        </article>
 
-        <div class="pub">
-            <div class="pub-img"><div class="placeholder">arXiv<br>2026</div></div>
+        <article class="pub" id="admit" data-tags="health first">
+            <button class="pub-media" aria-label="Enlarge figures for Admissible Diffusion"
+                data-hover="assets/papers/admit/alt-thumb.webp"
+                data-gallery='[{"src":"assets/papers/admit/still.webp","cap":"ADMIT: a multimodal encoder, treatment-conditioned latent block-wise diffusion with an admissibility (physiology) guard, and modality-specific decoders."},{"src":"assets/papers/admit/alt.webp","cap":"Generated counterfactual tumor-volume trajectories (solid, with bands) against ground truth (dashed) under different treatment policies."}]'>
+                <img class="still" src="assets/papers/admit/still-thumb.webp" alt="ADMIT architecture: multimodal history, latent diffusion with admissibility guard, generated trajectories" loading="lazy" width="640" height="280">
+                <span class="venue-tag">arXiv 2026</span>
+            </button>
             <div class="pub-text">
-                <div class="pub-title"><a href="https://arxiv.org/abs/2609.34433" target="_blank" rel="noopener">Admissible Diffusion for Multimodal Interventional Trajectories</a></div>
+                <h4 class="pub-title"><a href="https://arxiv.org/abs/2609.34433" target="_blank" rel="noopener">Admissible Diffusion for Multimodal Interventional Trajectories</a></h4>
                 <div class="pub-authors">X. Han*, <strong>S. Chaudhari</strong>*, J. Shao, P. P. Liang, S. Saria</div>
                 <div class="pub-venue">arXiv preprint, 2026</div>
+                <p class="pub-tldr">Treatment-conditioned latent diffusion over irregular multimodal patient histories, with physiological constraints applied during rollout, for generating what-if trajectories under alternative treatments.</p>
                 <div class="pub-links">
                     <a href="https://arxiv.org/abs/2609.34433" target="_blank" rel="noopener">arXiv</a>
                     <a href="https://arxiv.org/pdf/2609.34433" target="_blank" rel="noopener">pdf</a>
+                    <button class="bib-btn" aria-expanded="false">bibtex</button>
                 </div>
+<pre class="bib" hidden>@misc{han2026admissiblediffusionmultimodalinterventional,
+  title         = {Admissible Diffusion for Multimodal Interventional Trajectories},
+  author        = {Han, Xing and Chaudhari, Shravan and Shao, Jiarui and Liang, Paul Pu and Saria, Suchi},
+  year          = {2026},
+  eprint        = {2609.34433},
+  archivePrefix = {arXiv},
+  primaryClass  = {cs.LG},
+  url           = {https://arxiv.org/abs/2609.34433}
+}</pre>
             </div>
-        </div>
+        </article>
 
-        <div class="pub">
-            <div class="pub-img"><div class="placeholder">ECCV<br>2026</div></div>
+        <article class="pub" id="share" data-tags="continual">
+            <button class="pub-media" aria-label="Enlarge figures for Shared LoRA Subspaces"
+                data-hover="assets/papers/share/clip.webp"
+                data-gallery='[{"src":"assets/papers/share/still.webp","cap":"Share keeps one shared low-rank subspace: initialize it from existing adapters, adapt it continually, then merge and fine-tune."},{"src":"assets/papers/share/clip.webp","cap":"From the talk: the three phases of Share (initialization, continual adaptation, merging)."},{"src":"assets/papers/share/alt.webp","cap":"Continual text-to-image learning on four styles: separate LoRAs (top) vs. a single continually trained Share model (bottom)."}]'>
+                <img class="still" src="assets/papers/share/still-thumb.webp" alt="Share method diagram: initialization, continual adaptation, merging and fine-tuning" loading="lazy" width="640" height="200">
+                <span class="venue-tag accepted">ECCV 2026</span>
+                <span class="media-tag"><i class="fas fa-play"></i> clip</span>
+            </button>
             <div class="pub-text">
-                <div class="pub-title"><a href="https://arxiv.org/abs/2602.06043" target="_blank" rel="noopener">Shared LoRA Subspaces for Almost Strict Continual Learning</a></div>
+                <h4 class="pub-title"><a href="https://arxiv.org/abs/2602.06043" target="_blank" rel="noopener">Shared LoRA Subspaces for Almost Strict Continual Learning</a></h4>
                 <div class="pub-authors">P. Kaushik*, A. Vaidya*, <strong>S. Chaudhari</strong>, R. Chellappa, A. Yuille</div>
                 <div class="pub-venue">European Conference on Computer Vision (ECCV), 2026</div>
+                <p class="pub-tldr">Share continually fine-tunes a single shared low-rank subspace without replay, using up to 100× fewer parameters and 281× less memory than LoRA across image, language, 3D pose and text-to-image tasks.</p>
                 <div class="pub-links">
+                    <a href="https://toshi2k2.github.io/share/" target="_blank" rel="noopener"><i class="fas fa-globe"></i> project</a>
                     <a href="https://arxiv.org/abs/2602.06043" target="_blank" rel="noopener">arXiv</a>
                     <a href="https://arxiv.org/pdf/2602.06043" target="_blank" rel="noopener">pdf</a>
+                    <a href="https://github.com/ankit-vaidya19/Share" target="_blank" rel="noopener"><i class="fab fa-github"></i> code</a>
+                    <button class="bib-btn" aria-expanded="false">bibtex</button>
                 </div>
+<pre class="bib" hidden>@inproceedings{kaushik2026sharedlorasubspacesstrict,
+  title         = {Shared LoRA Subspaces for almost Strict Continual Learning},
+  author        = {Kaushik, Prakhar and Vaidya, Ankit and Chaudhari, Shravan and Chellappa, Rama and Yuille, Alan},
+  booktitle     = {Proceedings of the European Conference on Computer Vision (ECCV)},
+  year          = {2026},
+  eprint        = {2602.06043},
+  archivePrefix = {arXiv},
+  primaryClass  = {cs.LG},
+  url           = {https://arxiv.org/abs/2602.06043}
+}</pre>
             </div>
-        </div>
+        </article>
 
-        <div class="pub">
-            <div class="pub-img"><div class="placeholder">NeurIPS<br>2026</div></div>
+        <article class="pub" id="flame" data-tags="continual health first">
+            <button class="pub-media" aria-label="Enlarge figures for FLAME"
+                data-hover="assets/papers/flame/clip.webp"
+                data-gallery='[{"src":"assets/papers/flame/still.webp","cap":"Clinical tasks arrive with different modality mixes at design time and after deployment."},{"src":"assets/papers/flame/clip.webp","cap":"From the NeurIPS video: one router per modality feeding a shared expert pool, with one head per task."}]'>
+                <img class="still" src="assets/papers/flame/still-thumb.webp" alt="Clinical tasks with different modality combinations over time, before and after deployment" loading="lazy" width="640" height="260">
+                <span class="venue-tag accepted">NeurIPS 2026</span>
+                <span class="media-tag"><i class="fas fa-play"></i> clip</span>
+            </button>
             <div class="pub-text">
-                <div class="pub-title"><a href="https://arxiv.org/abs/2605.09355" target="_blank" rel="noopener">FLAME: Adaptive Mixture-of-Experts for Continual Multimodal Multi-Task Learning</a></div>
+                <h4 class="pub-title"><a href="https://arxiv.org/abs/2605.09355" target="_blank" rel="noopener">FLAME: Adaptive Mixture-of-Experts for Continual Multimodal Multi-Task Learning</a></h4>
                 <div class="pub-authors">X. Han*, <strong>S. Chaudhari</strong>*, T. Ranade, R. Chellappa, S. Saria</div>
                 <div class="pub-venue">Conference on Neural Information Processing Systems (NeurIPS) Main Track, 2026</div>
+                <p class="pub-tldr">A mixture-of-experts with one router per modality. It pretrains on tasks with different modality mixes, then adds new tasks by compressing expert knowledge into low-rank subspaces and expanding only the routers.</p>
                 <div class="pub-links">
                     <a href="https://arxiv.org/abs/2605.09355" target="_blank" rel="noopener">arXiv</a>
                     <a href="https://arxiv.org/pdf/2605.09355" target="_blank" rel="noopener">pdf</a>
+                    <a href="https://github.com/FLAME-NeuRIPS2026/FLAME" target="_blank" rel="noopener"><i class="fab fa-github"></i> code</a>
+                    <button class="bib-btn" aria-expanded="false">bibtex</button>
                 </div>
+<pre class="bib" hidden>@misc{han2026flameadaptivemixtureofexpertscontinual,
+  title         = {FLAME: Adaptive Mixture-of-Experts for Continual Multimodal Multi-Task Learning},
+  author        = {Han, Xing and Chaudhari, Shravan and Ranade, Tanvi and Chellappa, Rama and Saria, Suchi},
+  year          = {2026},
+  eprint        = {2605.09355},
+  archivePrefix = {arXiv},
+  primaryClass  = {cs.LG},
+  note          = {Accepted at NeurIPS 2026},
+  url           = {https://arxiv.org/abs/2605.09355}
+}</pre>
             </div>
-        </div>
+        </article>
 
-        <div class="pub">
-            <div class="pub-img"><div class="placeholder">EMNLP<br>2026</div></div>
+        <article class="pub" id="spider" data-tags="llm graphs first">
+            <button class="pub-media" aria-label="Enlarge figure for SpIDER"
+                data-hover="assets/papers/spider/clip.webp"
+                data-gallery='[{"src":"assets/papers/spider/still.webp","cap":"SpIDER: (1) rank functions by dense similarity to the issue, (2) expand along the code graph within four hops, (3) filter candidates with a language model."}]'>
+                <img class="still" src="assets/papers/spider/still-thumb.webp" alt="SpIDER pipeline: rank functions, neighbourhood discovery on the code graph, language model filter" loading="lazy" width="640" height="297">
+                <span class="venue-tag accepted">EMNLP 2026</span>
+                <span class="media-tag"><i class="fas fa-play"></i> steps</span>
+            </button>
             <div class="pub-text">
-                <div class="pub-title"><a href="https://arxiv.org/abs/2512.16956" target="_blank" rel="noopener">SpIDER: Spatially Informed Dense Embedding Retrieval for Software Issue Localization</a></div>
+                <h4 class="pub-title"><a href="https://arxiv.org/abs/2512.16956" target="_blank" rel="noopener">SpIDER: Spatially Informed Dense Embedding Retrieval for Software Issue Localization</a></h4>
                 <div class="pub-authors"><strong>S. Chaudhari</strong>, R. T. Jacob, M. Goswami, J. Cao, S. Rashid, C. Bock</div>
                 <div class="pub-venue">Conference on Empirical Methods in Natural Language Processing (EMNLP) Main Conference, 2026 &middot; <em>Work done at Amazon</em></div>
+                <p class="pub-tldr">Dense code retrieval that expands candidates along the repository graph and filters them with an LLM, improving Recall@20 by at least 27% relative across Python, Java, JavaScript and TypeScript on SpIDER-Bench.</p>
                 <div class="pub-links">
                     <a href="https://arxiv.org/abs/2512.16956" target="_blank" rel="noopener">arXiv</a>
                     <a href="https://arxiv.org/pdf/2512.16956" target="_blank" rel="noopener">pdf</a>
+                    <a href="https://github.com/amazon-science/SpIDER" target="_blank" rel="noopener"><i class="fab fa-github"></i> code</a>
+                    <a href="https://huggingface.co/datasets/AmazonScience/SpIDER-Bench" target="_blank" rel="noopener"><i class="fas fa-database"></i> data</a>
+                    <button class="bib-btn" aria-expanded="false">bibtex</button>
                 </div>
+<pre class="bib" hidden>@misc{chaudhari2026spiderspatiallyinformeddense,
+  title         = {SpIDER: Spatially Informed Dense Embedding Retrieval for Software Issue Localization},
+  author        = {Chaudhari, Shravan and Jacob, Rahul Thomas and Goswami, Mononito and Cao, Jiajun and Rashid, Shihab and Bock, Christian},
+  year          = {2026},
+  eprint        = {2512.16956},
+  archivePrefix = {arXiv},
+  primaryClass  = {cs.SE},
+  note          = {Accepted at EMNLP 2026 (Main Conference)},
+  url           = {https://arxiv.org/abs/2512.16956}
+}</pre>
             </div>
-        </div>
+        </article>
 
-        <div class="pub">
-            <div class="pub-img"><div class="placeholder">TMLR<br>2026</div></div>
+        <article class="pub" id="color-osda" data-tags="shift first">
+            <button class="pub-media" aria-label="Enlarge figures for Open-Set Domain Adaptation Under Background Distribution Shift"
+                data-gallery='[{"src":"assets/papers/osda/still.webp","cap":"Background shift: subtype proportions of known classes change between labelled source and unlabelled target, while a novel class appears only in the target."},{"src":"assets/papers/osda/anim.webp","cap":"Sweeping into the background-shift regime: the baseline&#39;s AUROC falls as shift grows while CoLOR&#39;s stays high."}]'>
+                <img class="still" src="assets/papers/osda/still-thumb.webp" alt="Bar charts of subtype probabilities in source and target, with a novel class in the target" loading="lazy" width="640" height="228">
+                <span class="venue-tag accepted">TMLR 2026</span>
+                <span class="media-tag"><i class="fas fa-film"></i> animation</span>
+            </button>
             <div class="pub-text">
-                <div class="pub-title"><a href="https://openreview.net/forum?id=uAJDta7VaQ" target="_blank" rel="noopener">Open-Set Domain Adaptation Under Background Distribution Shift: Challenges and a Provably Efficient Solution</a></div>
+                <h4 class="pub-title"><a href="https://openreview.net/forum?id=uAJDta7VaQ" target="_blank" rel="noopener">Open-Set Domain Adaptation Under Background Distribution Shift: Challenges and a Provably Efficient Solution</a></h4>
                 <div class="pub-authors"><strong>S. Chaudhari</strong>, Y. Wald, S. Saria</div>
                 <div class="pub-venue">Transactions on Machine Learning Research (TMLR), 2026</div>
+                <p class="pub-tldr">CoLOR detects novel classes even when the distribution of known classes shifts too, with provable guarantees, and outperforms existing open-set methods on image and text benchmarks.</p>
                 <div class="pub-links">
                     <a href="https://openreview.net/forum?id=uAJDta7VaQ" target="_blank" rel="noopener">OpenReview</a>
                     <a href="https://arxiv.org/abs/2512.01152" target="_blank" rel="noopener">arXiv</a>
                     <a href="https://arxiv.org/pdf/2512.01152" target="_blank" rel="noopener">pdf</a>
+                    <a href="https://github.com/Shra1-25/CoLOR" target="_blank" rel="noopener"><i class="fab fa-github"></i> code</a>
+                    <button class="bib-btn" aria-expanded="false">bibtex</button>
                 </div>
+<pre class="bib" hidden>@article{chaudhari2026openset,
+  title   = {Open-Set Domain Adaptation Under Background Distribution Shift: Challenges and A Provably Efficient Solution},
+  author  = {Chaudhari, Shravan S and Wald, Yoav and Saria, Suchi},
+  journal = {Transactions on Machine Learning Research},
+  issn    = {2835-8856},
+  year    = {2026},
+  url     = {https://openreview.net/forum?id=uAJDta7VaQ}
+}</pre>
             </div>
+        </article>
         </div>
 
-        <div class="pub">
-            <div class="pub-img"><div class="placeholder">arXiv<br>2025</div></div>
+        <!-- ================= 2025 ================= -->
+        <div class="year-group" data-year="2025">
+        <h3 class="year">2025</h3>
+
+        <article class="pub" id="universal-subspace" data-tags="continual">
+            <button class="pub-media" aria-label="Enlarge figures for The Universal Weight Subspace Hypothesis"
+                data-hover="assets/papers/unisub/alt-thumb.webp"
+                data-gallery='[{"src":"assets/papers/unisub/still.webp","cap":"Models trained on different data and initializations (ViT, LLaMA3-8B, GPT-2, Flan-T5) share a joint low-rank weight subspace."},{"src":"assets/papers/unisub/alt.webp","cap":"Mean scree plots for 500 Mistral LoRAs, 500 Vision Transformers and 50 LLaMA-8B models: a few principal directions carry most of the variance."}]'>
+                <img class="still" src="assets/papers/unisub/still-thumb.webp" alt="3D plot of explained variance per principal component across many models, showing a joint subspace" loading="lazy" width="640" height="298">
+                <span class="venue-tag">arXiv 2025</span>
+            </button>
             <div class="pub-text">
-                <div class="pub-title"><a href="https://arxiv.org/abs/2512.05117" target="_blank" rel="noopener">The Universal Weight Subspace Hypothesis</a></div>
+                <h4 class="pub-title"><a href="https://arxiv.org/abs/2512.05117" target="_blank" rel="noopener">The Universal Weight Subspace Hypothesis</a></h4>
                 <div class="pub-authors">P. Kaushik, <strong>S. Chaudhari</strong>, A. Vaidya, R. Chellappa, A. Yuille</div>
                 <div class="pub-venue">arXiv preprint, 2025</div>
+                <p class="pub-tldr">Spectral analysis of over 1,200 models, including 500 Mistral-7B LoRAs, 500 ViTs and 50 LLaMA-8B models, shows that networks trained on different tasks converge to shared low-dimensional weight subspaces.</p>
                 <div class="pub-links">
+                    <a href="https://toshi2k2.github.io/unisub/" target="_blank" rel="noopener"><i class="fas fa-globe"></i> project</a>
                     <a href="https://arxiv.org/abs/2512.05117" target="_blank" rel="noopener">arXiv</a>
                     <a href="https://arxiv.org/pdf/2512.05117" target="_blank" rel="noopener">pdf</a>
+                    <a href="https://github.com/toshi2k2/unisub" target="_blank" rel="noopener"><i class="fab fa-github"></i> code</a>
+                    <button class="bib-btn" aria-expanded="false">bibtex</button>
                 </div>
+<pre class="bib" hidden>@misc{kaushik2025universalweightsubspacehypothesis,
+  title         = {The Universal Weight Subspace Hypothesis},
+  author        = {Kaushik, Prakhar and Chaudhari, Shravan and Vaidya, Ankit and Chellappa, Rama and Yuille, Alan},
+  year          = {2025},
+  eprint        = {2512.05117},
+  archivePrefix = {arXiv},
+  primaryClass  = {cs.LG},
+  url           = {https://arxiv.org/abs/2512.05117}
+}</pre>
             </div>
-        </div>
+        </article>
 
-        <div class="pub">
-            <div class="pub-img"><div class="placeholder">CHI<br>2025</div></div>
+        <article class="pub" id="mllm-visual-perception" data-tags="llm first">
+            <button class="pub-media" aria-label="Enlarge figures for Multimodal LLM Augmented Reasoning"
+                data-gallery='[{"src":"assets/papers/chi/still.webp","cap":"Images from advertisement, art, interior design and suprematism, ordered by decreasing visual complexity."},{"src":"assets/papers/chi/alt.webp","cap":"Prompting setup: two images and task instructions go to a multimodal LLM, which returns a description, an explanation and a score."}]'>
+                <img class="still" src="assets/papers/chi/still-thumb.webp" alt="Grid of images from four domains ordered from high to low visual complexity" loading="lazy" width="640" height="398">
+                <span class="venue-tag accepted">CHI 2025 W</span>
+            </button>
             <div class="pub-text">
-                <div class="pub-title"><a href="https://arxiv.org/abs/2504.12511" target="_blank" rel="noopener">Multimodal LLM Augmented Reasoning for Interpretable Visual Perception Analysis</a></div>
+                <h4 class="pub-title"><a href="https://arxiv.org/abs/2504.12511" target="_blank" rel="noopener">Multimodal LLM Augmented Reasoning for Interpretable Visual Perception Analysis</a></h4>
                 <div class="pub-authors"><strong>S. Chaudhari</strong>, T. Akula, Y. Kim, T. Blake</div>
                 <div class="pub-venue">CHI 2025 Workshop on Human-AI Interaction for Augmented Reasoning &middot; <em>Work done at Amazon</em></div>
+                <p class="pub-tldr">An annotation-free framework that uses principles from psychology and cognitive science to test multimodal LLMs as assistants for judging and explaining visual complexity.</p>
                 <div class="pub-links">
                     <a href="https://arxiv.org/abs/2504.12511" target="_blank" rel="noopener">arXiv</a>
                     <a href="https://arxiv.org/pdf/2504.12511" target="_blank" rel="noopener">pdf</a>
+                    <button class="bib-btn" aria-expanded="false">bibtex</button>
                 </div>
+<pre class="bib" hidden>@inproceedings{chaudhari2025multimodalllmaugmentedreasoning,
+  title     = {Multimodal LLM Augmented Reasoning for Interpretable Visual Perception Analysis},
+  author    = {Chaudhari, Shravan and Akula, Trilokya and Kim, Yoon and Blake, Tom},
+  booktitle = {CHI 2025 Workshop on Human-AI Interaction for Augmented Reasoning},
+  year      = {2025},
+  url       = {https://arxiv.org/abs/2504.12511}
+}</pre>
             </div>
-        </div>
+        </article>
 
-        <div class="pub">
-            <div class="pub-img"><div class="placeholder">TMLR<br>2025</div></div>
+        <article class="pub" id="time-encoder" data-tags="graphs">
+            <button class="pub-media" aria-label="Enlarge figure for Between Linear and Sinusoidal"
+                data-gallery='[{"src":"assets/papers/timeenc/still.webp","cap":"Future link prediction on a dynamic graph: predicting interactions at time t5 from the history of timestamped edges."}]'>
+                <img class="still" src="assets/papers/timeenc/still-thumb.webp" alt="Timeline of interactions between four users used for future link prediction" loading="lazy" width="640" height="324">
+                <span class="venue-tag accepted">TMLR 2025</span>
+            </button>
             <div class="pub-text">
-                <div class="pub-title"><a href="https://openreview.net/forum?id=W6GQvdOGHg" target="_blank" rel="noopener">Between Linear and Sinusoidal: Rethinking the Time Encoder in Dynamic Graph Learning</a></div>
+                <h4 class="pub-title"><a href="https://openreview.net/forum?id=W6GQvdOGHg" target="_blank" rel="noopener">Between Linear and Sinusoidal: Rethinking the Time Encoder in Dynamic Graph Learning</a></h4>
                 <div class="pub-authors">H.-H. Chung, <strong>S. Chaudhari</strong>, X. Han, Y. Wald, S. Saria, J. Ghosh</div>
                 <div class="pub-venue">Transactions on Machine Learning Research (TMLR), 2025</div>
+                <p class="pub-tldr">Self-attention can recover time spans from simple linear time encodings. Using them improves TGAT and DyGFormer in most cases, and a 2-D linear encoder saves 43% of TGAT's parameters.</p>
                 <div class="pub-links">
                     <a href="https://openreview.net/forum?id=W6GQvdOGHg" target="_blank" rel="noopener">OpenReview</a>
                     <a href="https://arxiv.org/abs/2504.08129" target="_blank" rel="noopener">arXiv</a>
+                    <button class="bib-btn" aria-expanded="false">bibtex</button>
                 </div>
+<pre class="bib" hidden>@article{chung2025between,
+  title   = {Between Linear and Sinusoidal: Rethinking the Time Encoder in Dynamic Graph Learning},
+  author  = {Chung, Hsing-Huan and Chaudhari, Shravan S and Han, Xing and Wald, Yoav and Saria, Suchi and Ghosh, Joydeep},
+  journal = {Transactions on Machine Learning Research},
+  issn    = {2835-8856},
+  year    = {2025},
+  url     = {https://openreview.net/forum?id=W6GQvdOGHg}
+}</pre>
             </div>
-        </div>
+        </article>
 
-        <div class="pub">
-            <div class="pub-img"><div class="placeholder">CVPRW<br>2025</div></div>
+        <article class="pub" id="eigenlorax" data-tags="continual">
+            <button class="pub-media" aria-label="Enlarge figure for EigenLoRAx"
+                data-gallery='[{"src":"assets/papers/eigenlorax/still.webp","cap":"EigenLoRAx extracts principal components from pretrained LoRA adapters; a new task learns only lightweight coefficients on them."}]'>
+                <img class="still" src="assets/papers/eigenlorax/still-thumb.webp" alt="Diagram: pretrained LoRA adapters are decomposed into principal components with task-specific coefficients" loading="lazy" width="640" height="217">
+                <span class="venue-tag accepted">CVPR 2025 W</span>
+            </button>
             <div class="pub-text">
-                <div class="pub-title"><a href="https://openaccess.thecvf.com/content/CVPR2025W/TCV/papers/Kaushik_EigenLoRAx_Recycling_Adapters_to_Find_Principal_Subspaces_for_Resource-Efficient_Adaptation_CVPRW_2025_paper.pdf" target="_blank" rel="noopener">EigenLoRAx: Recycling Adapters to Find Principal Subspaces for Resource-Efficient Adaptation and Inference</a></div>
+                <h4 class="pub-title"><a href="https://openaccess.thecvf.com/content/CVPR2025W/TCV/papers/Kaushik_EigenLoRAx_Recycling_Adapters_to_Find_Principal_Subspaces_for_Resource-Efficient_Adaptation_CVPRW_2025_paper.pdf" target="_blank" rel="noopener">EigenLoRAx: Recycling Adapters to Find Principal Subspaces for Resource-Efficient Adaptation and Inference</a></h4>
                 <div class="pub-authors">P. Kaushik, A. Vaidya, <strong>S. Chaudhari</strong>, A. Yuille</div>
                 <div class="pub-venue">CVPR 2025 Workshops (Transformers for Computer Vision)</div>
+                <p class="pub-tldr">Recycles existing LoRA adapters into a principal subspace, so a new task only learns a few coefficients, reducing parameters and memory for both training and inference.</p>
                 <div class="pub-links">
+                    <a href="https://eigenlora.webflow.io/" target="_blank" rel="noopener"><i class="fas fa-globe"></i> project</a>
                     <a href="https://openaccess.thecvf.com/content/CVPR2025W/TCV/papers/Kaushik_EigenLoRAx_Recycling_Adapters_to_Find_Principal_Subspaces_for_Resource-Efficient_Adaptation_CVPRW_2025_paper.pdf" target="_blank" rel="noopener">pdf</a>
+                    <a href="https://arxiv.org/abs/2502.04700" target="_blank" rel="noopener">arXiv</a>
+                    <a href="https://github.com/toshi2k2/EigenLoRA" target="_blank" rel="noopener"><i class="fab fa-github"></i> code</a>
+                    <button class="bib-btn" aria-expanded="false">bibtex</button>
                 </div>
+<pre class="bib" hidden>@inproceedings{Kaushik_2025_eigenlorax,
+  title     = {EigenLoRAx: Recycling Adapters to Find Principal Subspaces for Resource-Efficient Adaptation and Inference},
+  author    = {Kaushik, Prakhar and Vaidya, Ankit and Chaudhari, Shravan and Yuille, Alan},
+  booktitle = {Proceedings of the Computer Vision and Pattern Recognition Conference (CVPR) Workshops},
+  month     = {6},
+  year      = {2025},
+  pages     = {649--659}
+}</pre>
             </div>
+        </article>
         </div>
 
-        <div class="pub">
-            <div class="pub-img"><div class="placeholder">EPJ<br>2024</div></div>
+        <!-- ================= 2024 ================= -->
+        <div class="year-group" data-year="2024">
+        <h3 class="year">2024</h3>
+
+        <article class="pub" id="cmssw-onnx" data-tags="health">
+            <button class="pub-media" aria-label="Enlarge figure for End-to-end Deep Learning Inference with CMSSW"
+                data-gallery='[{"src":"assets/papers/onnx/still.webp","cap":"The end-to-end framework inside CMSSW: detector data producers build frames that feed CNN taggers for electrons/photons, quarks/gluons, top jets and taus."}]'>
+                <img class="still" src="assets/papers/onnx/still-thumb.webp" alt="Flowchart of the end-to-end deep learning framework inside the CMS software" loading="lazy" width="640" height="237">
+                <span class="venue-tag accepted">EPJ WoC 2024</span>
+            </button>
             <div class="pub-text">
-                <div class="pub-title"><a href="https://doi.org/10.1051/epjconf/202429509015" target="_blank" rel="noopener">End-to-end Deep Learning Inference with CMSSW via ONNX using Docker</a></div>
+                <h4 class="pub-title"><a href="https://doi.org/10.1051/epjconf/202429509015" target="_blank" rel="noopener">End-to-end Deep Learning Inference with CMSSW via ONNX using Docker</a></h4>
                 <div class="pub-authors">P. Chaudhari, <strong>S. Chaudhari</strong>, R. Chudasama, S. Gleyzer</div>
                 <div class="pub-venue">EPJ Web of Conferences (CHEP), 295: 09015, 2024</div>
+                <p class="pub-tldr">Runs end-to-end deep learning inference inside the CMS software framework through ONNX on GPUs, benchmarked against CPUs on NERSC's Perlmutter using a Docker image of CMSSW.</p>
                 <div class="pub-links">
                     <a href="https://www.epj-conferences.org/articles/epjconf/pdf/2024/05/epjconf_chep2024_09015.pdf" target="_blank" rel="noopener">pdf</a>
+                    <a href="https://arxiv.org/abs/2309.14254" target="_blank" rel="noopener">arXiv</a>
+                    <button class="bib-btn" aria-expanded="false">bibtex</button>
                 </div>
+<pre class="bib" hidden>@article{dockercmssw,
+  title   = {End-to-end deep learning inference with CMSSW via ONNX using Docker},
+  author  = {Chaudhari, Purva and Chaudhari, Shravan and Chudasama, Ruchi and Gleyzer, Sergei},
+  journal = {EPJ Web of Conferences},
+  volume  = {295},
+  pages   = {09015},
+  year    = {2024},
+  doi     = {10.1051/epjconf/202429509015}
+}</pre>
             </div>
-        </div>
+        </article>
 
-        <div class="pub">
-            <div class="pub-img"><div class="placeholder">ECML<br>PKDD<br>2024</div></div>
+        <article class="pub" id="novel-node" data-tags="shift graphs">
+            <button class="pub-media" aria-label="Enlarge figures for Novel Node Category Detection"
+                data-hover="assets/papers/novelnode/alt-thumb.webp"
+                data-gallery='[{"src":"assets/papers/novelnode/still.webp","cap":"A novel node category appears in the target graph while proportions of existing categories shift."},{"src":"assets/papers/novelnode/alt.webp","cap":"RECO-SLIP: recall-constrained optimization combined with selective link prediction."}]'>
+                <img class="still" src="assets/papers/novelnode/still-thumb.webp" alt="Graph spanning source and target regions with a novel category circled in the target" loading="lazy" width="640" height="219">
+                <span class="venue-tag accepted">ECML-PKDD 2024</span>
+            </button>
             <div class="pub-text">
-                <div class="pub-title"><a href="https://arxiv.org/abs/2404.01216" target="_blank" rel="noopener">Novel Node Category Detection Under Subpopulation Shift</a></div>
+                <h4 class="pub-title"><a href="https://arxiv.org/abs/2404.01216" target="_blank" rel="noopener">Novel Node Category Detection Under Subpopulation Shift</a></h4>
                 <div class="pub-authors">H.-H. Chung, <strong>S. Chaudhari</strong>, Y. Wald, X. Han, J. Ghosh</div>
                 <div class="pub-venue">European Conference on Machine Learning and Principles and Practice of Knowledge Discovery in Databases (ECML-PKDD), 2024</div>
+                <p class="pub-tldr">RECO-SLIP finds nodes of novel categories in attributed graphs under subpopulation shift by combining recall-constrained learning with selective link prediction.</p>
                 <div class="pub-links">
                     <a href="https://arxiv.org/abs/2404.01216" target="_blank" rel="noopener">arXiv</a>
                     <a href="https://arxiv.org/pdf/2404.01216" target="_blank" rel="noopener">pdf</a>
+                    <a href="https://github.com/hsinghuan/novel-node-category-detection" target="_blank" rel="noopener"><i class="fab fa-github"></i> code</a>
+                    <button class="bib-btn" aria-expanded="false">bibtex</button>
                 </div>
+<pre class="bib" hidden>@inproceedings{chung_novel_2024,
+  title     = {Novel Node Category Detection Under Subpopulation Shift},
+  author    = {Chung, Hsing-Huan and Chaudhari, Shravan and Wald, Yoav and Han, Xing and Ghosh, Joydeep},
+  booktitle = {Machine Learning and Knowledge Discovery in Databases. Research Track},
+  publisher = {Springer Nature Switzerland},
+  address   = {Cham},
+  pages     = {196--212},
+  year      = {2024},
+  isbn      = {978-3-031-70359-1}
+}</pre>
             </div>
-        </div>
+        </article>
 
-        <div class="pub">
-            <div class="pub-img"><div class="placeholder">Nature<br>Sci.&nbsp;Rep.<br>2024</div></div>
+        <article class="pub" id="s4mi" data-tags="health">
+            <button class="pub-media" aria-label="Enlarge figures for Shifting to Machine Supervision"
+                data-hover="assets/papers/scirep/alt-thumb.webp"
+                data-gallery='[{"src":"assets/papers/scirep/still.webp","cap":"Applying CASS: self-supervised pretraining without labels, then supervised fine-tuning, on three medical imaging datasets (from the paper, CC BY 4.0)."},{"src":"assets/papers/scirep/alt.webp","cap":"Saliency maps on an ISIC-2017 sample (from the paper, CC BY 4.0)."}]'>
+                <img class="still" src="assets/papers/scirep/still-thumb.webp" alt="Pipeline diagram for self- and semi-supervised learning on three medical imaging datasets" loading="lazy" width="640" height="540">
+                <span class="venue-tag accepted">Sci. Rep. 2024</span>
+            </button>
             <div class="pub-text">
-                <div class="pub-title"><a href="https://doi.org/10.1038/s41598-024-61822-9" target="_blank" rel="noopener">Shifting to Machine Supervision: Annotation-Efficient Semi- and Self-Supervised Learning for Automatic Medical Image Segmentation and Classification</a></div>
+                <h4 class="pub-title"><a href="https://doi.org/10.1038/s41598-024-61822-9" target="_blank" rel="noopener">Shifting to Machine Supervision: Annotation-Efficient Semi- and Self-Supervised Learning for Automatic Medical Image Segmentation and Classification</a></h4>
                 <div class="pub-authors">P. Singh, R. Chukkapalli, <strong>S. Chaudhari</strong>, L. Chen, M. Chen, J. Pan, C. Smuda, J. Cirrone</div>
                 <div class="pub-venue">Scientific Reports, 14: 10820, 2024</div>
+                <p class="pub-tldr">Benchmarks self- and semi-supervised learning on three medical imaging datasets: self-supervision beats supervised classification, and semi-supervised segmentation beats full supervision with 50% fewer labels.</p>
                 <div class="pub-links">
                     <a href="https://www.nature.com/articles/s41598-024-61822-9" target="_blank" rel="noopener">Nature</a>
+                    <a href="https://github.com/pranavsinghps1/S4MI" target="_blank" rel="noopener"><i class="fab fa-github"></i> code</a>
+                    <button class="bib-btn" aria-expanded="false">bibtex</button>
                 </div>
+<pre class="bib" hidden>@article{Singh2024,
+  title   = {Shifting to machine supervision: annotation-efficient semi and self-supervised learning for automatic medical image segmentation and classification},
+  author  = {Singh, Pranav and Chukkapalli, Raviteja and Chaudhari, Shravan and Chen, Luoyao and Chen, Mei and Pan, Jinqian and Smuda, Craig and Cirrone, Jacopo},
+  journal = {Scientific Reports},
+  volume  = {14},
+  number  = {1},
+  pages   = {10820},
+  year    = {2024},
+  doi     = {10.1038/s41598-024-61822-9}
+}</pre>
             </div>
+        </article>
         </div>
 
-        <div class="pub">
-            <div class="pub-img"><div class="placeholder">ICCVW<br>2023</div></div>
+        <!-- ================= 2023 ================= -->
+        <div class="year-group" data-year="2023">
+        <h3 class="year">2023</h3>
+
+        <article class="pub" id="iccvw-segmentation" data-tags="health">
+            <button class="pub-media" aria-label="Enlarge figures for Enhancing Medical Image Segmentation"
+                data-gallery='[{"src":"assets/papers/iccvw/still.webp","cap":"Segmentation task: input images (left) and target masks (right) for dermatomyositis and skin-lesion data."},{"src":"assets/papers/iccvw/alt.webp","cap":"Segmentation architecture with autoencoder post-processing, trained on a combined cross-entropy and MSE loss."}]'>
+                <img class="still" src="assets/papers/iccvw/still-thumb.webp" alt="Medical images paired with their segmentation masks" loading="lazy" width="640" height="636">
+                <span class="venue-tag accepted">ICCV 2023 W</span>
+            </button>
             <div class="pub-text">
-                <div class="pub-title"><a href="https://openaccess.thecvf.com/content/ICCV2023W/CVAMD/papers/Singh_Enhancing_Medical_Image_Segmentation_Optimizing_Cross-Entropy_Weights_and_Post-Processing_with_ICCVW_2023_paper.pdf" target="_blank" rel="noopener">Enhancing Medical Image Segmentation: Optimizing Cross-Entropy Weights and Post-Processing with Autoencoders</a></div>
+                <h4 class="pub-title"><a href="https://openaccess.thecvf.com/content/ICCV2023W/CVAMD/papers/Singh_Enhancing_Medical_Image_Segmentation_Optimizing_Cross-Entropy_Weights_and_Post-Processing_with_ICCVW_2023_paper.pdf" target="_blank" rel="noopener">Enhancing Medical Image Segmentation: Optimizing Cross-Entropy Weights and Post-Processing with Autoencoders</a></h4>
                 <div class="pub-authors">P. Singh, L. Chen, M. Chen, J. Pan, R. Chukkapalli, <strong>S. Chaudhari</strong>, J. Cirrone</div>
                 <div class="pub-venue">ICCV 2023 Workshops, pp. 2684–2693</div>
+                <p class="pub-tldr">Tuning cross-entropy weights and adding autoencoder post-processing improves dermatomyositis segmentation by about 12% on average over the prior state of the art for U-Net and U-Net++.</p>
                 <div class="pub-links">
                     <a href="https://openaccess.thecvf.com/content/ICCV2023W/CVAMD/papers/Singh_Enhancing_Medical_Image_Segmentation_Optimizing_Cross-Entropy_Weights_and_Post-Processing_with_ICCVW_2023_paper.pdf" target="_blank" rel="noopener">pdf</a>
+                    <button class="bib-btn" aria-expanded="false">bibtex</button>
                 </div>
+<pre class="bib" hidden>@inproceedings{Singh_2023_ICCV,
+  title     = {Enhancing Medical Image Segmentation: Optimizing Cross-Entropy Weights and Post-Processing with Autoencoders},
+  author    = {Singh, Pranav and Chen, Luoyao and Chen, Mei and Pan, Jinqian and Chukkapalli, Raviteja and Chaudhari, Shravan and Cirrone, Jacopo},
+  booktitle = {Proceedings of the IEEE/CVF International Conference on Computer Vision (ICCV) Workshops},
+  month     = {10},
+  year      = {2023},
+  pages     = {2684--2693}
+}</pre>
             </div>
+        </article>
         </div>
 
-        <div class="pub">
-            <div class="pub-img"><div class="placeholder">EPJ<br>2021</div></div>
+        <!-- ================= 2021 ================= -->
+        <div class="year-group" data-year="2021">
+        <h3 class="year">2021</h3>
+
+        <article class="pub" id="boosted-top" data-tags="health">
+            <button class="pub-media" aria-label="Enlarge figure for End-to-End Jet Classification of Boosted Top Quarks"
+                data-gallery='[{"src":"assets/papers/boostedtop/still.webp","cap":"Detector-channel images (track pT, ECAL, HCAL and pixel layers BPIX 1–3) for the two jet classes, y = 0 and y = 1."}]'>
+                <img class="still" src="assets/papers/boostedtop/still-thumb.webp" alt="Grid of detector-channel images for two jet classes" loading="lazy" width="640" height="523">
+                <span class="venue-tag accepted">EPJ WoC 2021</span>
+            </button>
             <div class="pub-text">
-                <div class="pub-title"><a href="https://www.epj-conferences.org/articles/epjconf/abs/2021/05/epjconf_chep2021_04030/epjconf_chep2021_04030.html" target="_blank" rel="noopener">End-to-End Jet Classification of Boosted Top Quarks with CMS Open Data</a></div>
+                <h4 class="pub-title"><a href="https://www.epj-conferences.org/articles/epjconf/abs/2021/05/epjconf_chep2021_04030/epjconf_chep2021_04030.html" target="_blank" rel="noopener">End-to-End Jet Classification of Boosted Top Quarks with CMS Open Data</a></h4>
                 <div class="pub-authors">M. Andrews, B. Burkle, D. D. Croce, <strong>S. Chaudhari</strong>, S. Gleyzer, U. Heintz, M. Naraina, M. Paulini, E. Usai</div>
                 <div class="pub-venue">EPJ Web of Conferences (CHEP), 251: 04030, 2021</div>
+                <p class="pub-tldr">Classifies boosted top-quark jets end-to-end from low-level CMS Open Data detector images; adding derived track quantities to calorimeter and pixel hits raises ROC-AUC from 0.975 to 0.982.</p>
                 <div class="pub-links">
                     <a href="https://www.epj-conferences.org/articles/epjconf/abs/2021/05/epjconf_chep2021_04030/epjconf_chep2021_04030.html" target="_blank" rel="noopener">paper</a>
+                    <button class="bib-btn" aria-expanded="false">bibtex</button>
                 </div>
+<pre class="bib" hidden>@article{E2E,
+  title   = {End-to-End Jet Classification of Boosted Top Quarks with CMS Open Data},
+  author  = {Andrews, Michael and Burkle, Bjorn and Di Croce, Davide and Chaudhari, Shravan and Gleyzer, Sergei and Heintz, Ulrich and Narain, Meenakshi and Paulini, Manfred and Usai, Emanuele},
+  journal = {EPJ Web of Conferences},
+  volume  = {251},
+  pages   = {04030},
+  year    = {2021},
+  doi     = {10.1051/epjconf/202125104030}
+}</pre>
             </div>
-        </div>
+        </article>
 
-        <div class="pub">
-            <div class="pub-img"><div class="placeholder">EPJ<br>2021</div></div>
+        <article class="pub" id="accelerating-e2e" data-tags="health">
+            <button class="pub-media" aria-label="Enlarge figures for Accelerating End-to-End Deep Learning for Particle Reconstruction"
+                data-hover="assets/papers/accelerating/alt-thumb.webp"
+                data-gallery='[{"src":"assets/papers/accelerating/still.webp","cap":"Composite images of a simulated boosted top-quark jet built from pixel, track, ECAL and HCAL layers."},{"src":"assets/papers/accelerating/alt.webp","cap":"The end-to-end framework pipeline inside CMSSW, from detector arrays to taggers."}]'>
+                <img class="still" src="assets/papers/accelerating/still-thumb.webp" alt="Composite detector images of a simulated boosted top quark jet" loading="lazy" width="640" height="241">
+                <span class="venue-tag accepted">EPJ WoC 2021</span>
+            </button>
             <div class="pub-text">
-                <div class="pub-title"><a href="https://www.epj-conferences.org/articles/epjconf/pdf/2021/05/epjconf_chep2021_03057.pdf" target="_blank" rel="noopener">Accelerating End-to-End Deep Learning for Particle Reconstruction using CMS Open Data</a></div>
+                <h4 class="pub-title"><a href="https://www.epj-conferences.org/articles/epjconf/pdf/2021/05/epjconf_chep2021_03057.pdf" target="_blank" rel="noopener">Accelerating End-to-End Deep Learning for Particle Reconstruction using CMS Open Data</a></h4>
                 <div class="pub-authors">M. Andrews, B. Burkle, D. D. Croce, <strong>S. Chaudhari</strong>, S. Gleyzer, U. Heintz, M. Naraina, M. Paulini, E. Usai</div>
                 <div class="pub-venue">EPJ Web of Conferences (CHEP), 251: 03057, 2021</div>
+                <p class="pub-tldr">Integrates end-to-end deep learning into the CMS software framework and scales its training across multiple GPUs and Google TPUs on a top-quark benchmark.</p>
                 <div class="pub-links">
                     <a href="https://www.epj-conferences.org/articles/epjconf/pdf/2021/05/epjconf_chep2021_03057.pdf" target="_blank" rel="noopener">pdf</a>
+                    <button class="bib-btn" aria-expanded="false">bibtex</button>
                 </div>
+<pre class="bib" hidden>@article{AcceleratingE2E,
+  title   = {Accelerating End to End Deep Learning for Particle Reconstruction using CMS open data},
+  author  = {Andrews, Michael and Burkle, Bjorne and Di Croce, Davide and Chaudhari, Shravan and Gleyzer, Sergei and Heintz, Ulrich and Narain, Meenakshi and Paulini, Manfred and Usai, Emanuele},
+  journal = {EPJ Web of Conferences},
+  volume  = {251},
+  pages   = {03057},
+  year    = {2021},
+  doi     = {10.1051/epjconf/202125103057}
+}</pre>
             </div>
+        </article>
         </div>
 
     </section>
 
     <!-- ======== EXPERIENCE ======== -->
-    <section class="block">
+    <section class="block" id="experience">
         <h2>Experience</h2>
         <ul class="exp">
             <li>
@@ -394,7 +783,7 @@
     </section>
 
     <!-- ======== EDUCATION ======== -->
-    <section class="block">
+    <section class="block" id="education">
         <h2>Education</h2>
         <ul class="exp">
             <li>
@@ -443,30 +832,31 @@
 
     <footer>
         <p class="muted">
-            Last updated October 2026 ·
-            <a href="https://github.com/Shra1-25/shravan.github.io" target="_blank" rel="noopener">source on GitHub</a>
+            Last updated December 2026 ·
+            <a href="https://github.com/Shra1-25/Shra1-25.github.io" target="_blank" rel="noopener">source on GitHub</a>
         </p>
     </footer>
 
 </main>
 
-<script>
-    (function() {
-        var btn = document.getElementById('theme-toggle');
-        var icon = btn.querySelector('i');
-        function setIcon() {
-            var t = document.documentElement.getAttribute('data-theme');
-            icon.className = t === 'dark' ? 'fas fa-sun' : 'fas fa-moon';
-        }
-        setIcon();
-        btn.addEventListener('click', function() {
-            var t = document.documentElement.getAttribute('data-theme') === 'dark' ? 'light' : 'dark';
-            document.documentElement.setAttribute('data-theme', t);
-            try { localStorage.setItem('theme', t); } catch (e) {}
-            setIcon();
-        });
-    })();
-</script>
+<!-- ======== LIGHTBOX ======== -->
+<div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Figure viewer" hidden>
+    <div class="lb-frame">
+        <button class="lb-close" aria-label="Close"><i class="fas fa-xmark"></i></button>
+        <button class="lb-prev" aria-label="Previous figure"><i class="fas fa-chevron-left"></i></button>
+        <figure>
+            <img class="lb-img" alt="">
+            <figcaption>
+                <span class="lb-title"></span>
+                <span class="lb-cap"></span>
+                <span class="lb-count"></span>
+            </figcaption>
+        </figure>
+        <button class="lb-next" aria-label="Next figure"><i class="fas fa-chevron-right"></i></button>
+    </div>
+</div>
+
+<script src="assets/js/site.js" defer></script>
 
 <!-- ======== custom click tracking ======== -->
 <script>
@@ -491,7 +881,7 @@
 
             // CV download (anywhere on page)
             if (/\/CV\.pdf(\?|$)/i.test(href)) {
-                gtag('event', 'cv_download', { file_name: 'CV.pdf', source: a.closest('.contact') ? 'header' : 'inline' });
+                gtag('event', 'cv_download', { file_name: 'CV.pdf', source: a.closest('.contact') ? 'header' : (a.closest('.nav') ? 'nav' : 'inline') });
                 return;
             }
 
